@@ -1,0 +1,67 @@
+### Audio Ports
+PC/laptop/tablet/smart phone and other devices usually supports multiple audio ports:
+  * DP
+  * HDMI
+  * Line in
+  * Line out
+  * Combo (mono mic + dual hp)
+  ...
+
+### Convert various audio ports to TRS
+We can convert these ports into analog TRS form, so they can be connected with TRS-TRS cable directly.
+* Playback port
+  * DP ---> HP port on DP monitor (dual)
+  * HDMI ---> HP port on HDMI monitor (dual)
+  * COMBO ---> HP port on spliter (dual)
+  * Line out (dual)
+* Capture port
+  * COMBO ---> MIC port on spliter (mono). An adapter is required for direct connection to playback port.
+  * Line in (dual)
+
+### Testing example
+* play and capture
+  * playback though COMBO hp port, and capture from COMBO mic port:
+
+          $ bat -D plughw:0,0 -c 1 -f test.wav
+
+        or
+
+          $ bat -P plughw:0,0 -C plughw:0,0 -c 1 -F 997
+* single line mode
+  * playback through DP port, and capture from line in port on another machine:
+
+        playback machine:
+
+          $ bat -P plughw:0,3 -c 2 -F 250,500 -n 0
+
+        capture machine:
+
+          $ bat -C plughw:1,0 -c 2 -F 250,500
+* if target frequency (in option "-F") be detected, return 0. Otherwise return error code.
+
+          $ ./bat -D plughw:1,0 -c 2 -F 250,500
+
+          bat version 0.01
+
+          Entering playback thread (ALSA).
+          Playing generated audio sine wave
+          Entering capture thread (ALSA).
+          Recording ...
+          Playback completed.
+          Capture completed.
+
+          BAT analysed signal has 88200 frames at 44100 Hz, 2 channels, 2 bytes per sample
+
+          Channel 1 - Checking for target frequency 250.00 Hz
+          Detected peak at 250.50 Hz of 43.28 dB
+            Total 45.9 dB from 250.00 to 250.50 Hz
+            PASS: Peak detected at target frequency
+          Detected at least 1 signal(s) in total
+
+          Channel 2 - Checking for target frequency 500.00 Hz
+          Detected peak at 500.50 Hz of 44.87 dB
+            Total 45.8 dB from 500.00 to 500.50 Hz
+            PASS: Peak detected at target frequency
+          Detected at least 1 signal(s) in total
+
+          Return value is 0
