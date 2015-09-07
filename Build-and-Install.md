@@ -1,11 +1,11 @@
 ### Environment
-BAT is an optional module in alsa-utils package. Besides dependencies required by alsa-utils, BAT need support from several libs:
+BAT is an optional module in alsa-utils package. Besides dependencies required by alsa-utils, BAT needs support from other libs:
   * libfftw3.so
   * libpthread.so
   * libm.so
   * libtinyalsa.so(optional)
 
-We list packages required for BAT building under Ubuntu 14.04.02.
+We list packages required for BAT building under Ubuntu 14.04.02:
 
 * alsalib:
 
