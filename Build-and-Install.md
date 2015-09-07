@@ -4,6 +4,7 @@ BAT is an optional module in alsa-utils package. Besides dependencies required b
   * libpthread.so
   * libm.so
   * libtinyalsa.so(optional)
+
 We list packages required for BAT building under Ubuntu 14.04.02.
 
 * alsalib:
@@ -18,7 +19,7 @@ We list packages required for BAT building under Ubuntu 14.04.02.
 
         $ sudo apt-get install libfftw3-dev
 
-* tinyalsa lib: (optional, if you want tinyalsa support with -t option, which is supported since V0.2)
+* tinyalsa lib: (optional, if you want tinyalsa support with -t option, which is not supported till V0.2)
 
         $ git clone https://github.com/tinyalsa/tinyalsa.git
 
@@ -32,6 +33,7 @@ We list packages required for BAT building under Ubuntu 14.04.02.
 
 ### Install
 By default BAT is enabled in alsa-utils package. User can disable BAT by apply --disable-bat option on ./gitcompile and ./configure commands.
+
         $ ./gitcompile
 
         $ ./configure
