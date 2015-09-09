@@ -4,3 +4,14 @@ BAT (Basic Audio Tester) is a simple command line utility intended to automate a
 
 ## Infrastucture
 ![BAT Infrastructure](https://cloud.githubusercontent.com/assets/10491584/9727863/080c65d6-5636-11e5-84f1-24883647650f.png)
+
+## Features for current release (1.0.29-bat-rc1)
+- Analog and display(both DP/HDMI) audio playback
+- Analog audio capture and spectrum analyze
+- Only PCM format
+- Configurable parameters:
+-- Input source selection for playback: auto-generated with a specified frequency or existing sine WAV file
+-- channel number (mono or stereo)
+-- sample rate
+-- input sound clip duration (default 2 seconds)
+-- bit depth per sample (usually 8/16/24/32 bits)
