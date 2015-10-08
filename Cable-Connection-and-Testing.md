@@ -7,25 +7,24 @@ PC/laptop/tablet/smart phone and other devices usually supports multiple audio p
   * Combo (mono mic + dual hp)
   ...
 
-### Convert various audio ports to TRS
-We can convert these ports into analog TRS form, so they can be connected with TRS-TRS cable directly.
-* Playback port
-  * DP ---> HP port on DP monitor (dual)
-  * HDMI ---> HP port on HDMI monitor (dual)
-  * COMBO ---> HP port on spliter (dual)
-  * Line out (dual)
-* Capture port
-  * COMBO ---> MIC port on spliter (mono). An adapter is required for direct connection to playback port.
-  * Line in (dual)
+### Line-out to line-in loop back connection
+For line-out/line-in port, we can set up a loop back route with a TRS-TRS cable directly.
+![bat-lineout-to-linein-loopback-connection](https://cloud.githubusercontent.com/assets/10491584/10355390/de30a69e-6d9d-11e5-9020-0359af828221.png)
+We can also use DP/HDMI audio paths by converting digital port into analog port:
+  * DP ---> Line-out port on DP monitor
+  * HDMI ---> Line-out port on HDMI monitor
+Line-out to line-in loop back connection usually supports 2 channels.
 
+### Combo loop back connection
 For combo port, an RC filter is required for isolating between hp out and mic in:
 ![combo loopback](https://cloud.githubusercontent.com/assets/10491584/9751562/f61915ba-56d8-11e5-9a0b-e547fb1c9c61.png)
+Combo loop back connection usually supports only 1 channel, due to the mono mic.
 
 ### Testing example
 * play and capture
   * playback though COMBO hp port, and capture from COMBO mic port:
 
-          $ bat -D plughw:0,0 -c 1 -f test.wav
+          $ bat -D plughw:0,0 -c 1 --file test.wav
 
         or
 
@@ -40,7 +39,7 @@ For combo port, an RC filter is required for isolating between hp out and mic in
         capture machine:
 
           $ bat -C plughw:1,0 -c 2 -F 250,500
-* if target frequency (in option "-F") be detected, return 0. Otherwise return error code.
+* if target frequency (set by option "-F". 997 Hz by default) be detected, return 0. Otherwise return error code.
 
           $ ./bat -D plughw:1,0 -c 2 -F 250,500
 
