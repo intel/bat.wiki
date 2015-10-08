@@ -24,16 +24,16 @@ For combo port, an RC filter is required for isolating between hp out and mic in
 Combo loop back connection usually supports only 1 channel, due to the mono mic.
 
 ### Testing example
-* play and capture
-  * playback though COMBO hp port, and capture from COMBO mic port:
+* Play and capture
+  * Playback though COMBO hp port, and capture from COMBO mic port:
 
           $ bat -D plughw:0,0 -c 1 --file test.wav
 
         or
 
           $ bat -P plughw:0,0 -C plughw:0,0 -c 1 -F 997
-* single line mode
-  * playback through DP port, and capture from line in port on another machine:
+* Single line mode
+  * Playback through DP port, and capture from line in port on another machine:
 
         playback machine:
 
@@ -42,7 +42,7 @@ Combo loop back connection usually supports only 1 channel, due to the mono mic.
         capture machine:
 
           $ bat -C plughw:1,0 -c 2 -F 250,500
-* if target frequency (set by option "-F". 997 Hz by default) be detected, return 0. Otherwise return error code.
+* If target frequency (set by option "-F". 997 Hz by default) be detected, return 0. Otherwise return error code.
 
           $ ./bat -D plughw:1,0 -c 2 -F 250,500
 
