@@ -10,6 +10,7 @@ PC/laptop/tablet/smart phone and other devices usually supports multiple audio p
 ### Line-out to line-in loop back connection
 For line-out/line-in port, we can set up a loop back route with a TRS-TRS cable directly.
 ![bat-lineout-to-linein-loopback-connection](https://cloud.githubusercontent.com/assets/10491584/10355390/de30a69e-6d9d-11e5-9020-0359af828221.png)
+
 We can also use DP/HDMI audio paths by converting digital port into analog port:
   * DP ---> Line-out port on DP monitor
   * HDMI ---> Line-out port on HDMI monitor
@@ -18,6 +19,7 @@ Line-out to line-in loop back connection usually supports 2 channels.
 ### Combo loop back connection
 For combo port, an RC filter is required for isolating between hp out and mic in:
 ![combo loopback](https://cloud.githubusercontent.com/assets/10491584/9751562/f61915ba-56d8-11e5-9a0b-e547fb1c9c61.png)
+
 Combo loop back connection usually supports only 1 channel, due to the mono mic.
 
 ### Testing example
