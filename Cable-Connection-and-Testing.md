@@ -14,6 +14,7 @@ For line-out/line-in port, we can set up a loop back route with a TRS-TRS cable 
 We can also use DP/HDMI audio paths by converting digital port into analog port:
   * DP ---> Line-out port on DP monitor
   * HDMI ---> Line-out port on HDMI monitor
+
 Line-out to line-in loop back connection usually supports 2 channels.
 
 ### Combo loop back connection
