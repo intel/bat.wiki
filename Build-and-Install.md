@@ -7,10 +7,6 @@ BAT is an optional module in alsa-utils package. Besides dependencies required b
 
 We list packages required for BAT building under Ubuntu 14.04.02:
 
-* alsalib:
-
-        $ sudo apt-get install libasound2-dev
-
 * building dependencies of alsa-utils:
 
         $ sudo apt-get build-dep alsa-utils
