@@ -15,7 +15,7 @@ We list packages required for BAT building under Ubuntu 14.04.02:
 
         $ sudo apt-get install libfftw3-dev
 
-* tinyalsa lib: (optional, if you want tinyalsa support with -t option, which is not open-sourced yet)
+* tinyalsa lib: (optional, if you want tinyalsa support with -t option. Tinyalsa support is not open-sourced in BAT yet)
 
         $ git clone https://github.com/tinyalsa/tinyalsa.git
 
