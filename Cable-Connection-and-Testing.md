@@ -23,11 +23,9 @@ For combo port, an RC filter is required for isolating between hp out and mic in
 Pick up either way for loopback connection:
 
 ![combo loopback](https://cloud.githubusercontent.com/assets/10491584/9751562/f61915ba-56d8-11e5-9a0b-e547fb1c9c61.png)
-
 or
 
 ![combo loopback1](https://source.android.com/devices/audio/images/loopback_circuit.png)
-
 (please refer to https://source.android.com/devices/audio/loopback.html)
 
 Combo loop back connection usually supports only 1 channel, due to the mono mic.
