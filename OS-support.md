@@ -5,5 +5,5 @@
         $ bat -Ddefault
 ### Chromium OS
         $ bat -Ddefault
-### Android
+### Android/Linux with tinyalsa
         $ bat -D<soundcard> -t
