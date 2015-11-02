@@ -1,8 +1,9 @@
 ### Linux
-        $ bat -D hw/plughw
+        $ bat -D<soundcard>
 ### Ubuntu/Fedora
         $ bat -Dpulse
+        $ bat -Ddefault
 ### Chromium OS
-        $ bat -Dcras
+        $ bat -Ddefault
 ### Android
-        $ bat -D hw/plughw -t
+        $ bat -D<soundcard> -t
