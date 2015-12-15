@@ -7,7 +7,7 @@ BAT is now available on alsa-utils package. Access from browser: http://git.alsa
 ## Infrastucture
 ![BAT Infrastructure](https://cloud.githubusercontent.com/assets/10491584/9727863/080c65d6-5636-11e5-84f1-24883647650f.png)
 
-## Features for current release (1.0.29-bat1)
+## Features for current release (1.1.0-bat1)
 - [ ] Analog and display(both DP/HDMI) audio playback
 - [ ] Analog audio capture and spectrum analyze
 - [ ] Only PCM format
