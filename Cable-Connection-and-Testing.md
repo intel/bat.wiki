@@ -46,14 +46,14 @@ Combo loop back connection usually supports only 1 channel, due to the mono mic.
 
         playback machine:
 
-          $ bat -P plughw:0,3 -c 2 -F 250,500 -n 0
+          $ bat -P plughw:0,3 -c 2 -F 250:500 -n 0
 
         capture machine:
 
-          $ bat -C plughw:1,0 -c 2 -F 250,500
+          $ bat -C plughw:1,0 -c 2 -F 250:500
 * If target frequency (set by option "-F". 997 Hz by default) be detected, return 0. Otherwise return error code.
 
-          $ ./bat -D plughw:1,0 -c 2 -F 250,500
+          $ ./bat -D plughw:1,0 -c 2 -F 250:500
 
           bat version 0.01
 
