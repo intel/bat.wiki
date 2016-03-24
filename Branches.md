@@ -1,3 +1,3 @@
-master: develop branch. Patches for new features or bug fixes will be committed here after carefully checked.
+master: main branch. Patches for new features or bug fixes will be committed here after carefully checked. Usually this branch is synced with alsa-utils master branch.
 
-release: stable branch. This branch is for production release. We never check in commits on this branch.
+dev: develop branch. Features under development will be committed here.
