@@ -37,4 +37,4 @@ After install, a bash script can be used to test basic alsabat features. You nee
 
         $ alsabat-test.sh
 
-You can 
+Your hardware may not support all features so some cases may fail. With the command above, In my Haswell PC, 19/20 cases passes with ALSA backend, and 14/20 cases passes with tinyalsa backend.
