@@ -1,3 +1,7 @@
+### Connection framework
+A typical infrastructure showing the analog test connection.
+![HDMI/DP/analog audio testing connection](https://cloud.githubusercontent.com/assets/10491584/14047629/f74fd7aa-f2e3-11e5-8c30-29a681efa907.png)
+
 ### Audio Ports
 PC/laptop/tablet/smart phone and other devices usually supports multiple audio ports:
   * DP
