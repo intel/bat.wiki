@@ -31,3 +31,10 @@ BAT is installed together with other component in alsa-utils package. To disable
         $ make
 
         $ sudo make install
+
+### Testing
+After install, a bash script can be used to test basic alsabat features. You need to loopback connect the line-in and the line-out port on your computer, and run
+
+        $ alsabat-test.sh
+
+You can 
