@@ -32,28 +32,28 @@ or
 
 Combo loop back connection usually supports only 1 channel, due to the mono mic.
 
-### Testing example
+### Basic Commands
 * Play and capture
   * Playback though COMBO hp port, and capture from COMBO mic port:
 
-          $ bat -D plughw:0,0 -c 1 --file test.wav
+          $ alsabat -D plughw:0,0 -c 1 --file test.wav
 
         or
 
-          $ bat -P plughw:0,0 -C plughw:0,0 -c 1 -F 997
+          $ alsabat -P plughw:0,0 -C plughw:0,0 -c 1 -F 997
 * Single line mode
   * Playback through DP port, and capture from line in port on another machine:
 
         playback machine:
 
-          $ bat -P plughw:0,3 -c 2 -F 250:500 -n 0
+          $ alsabat -P plughw:0,3 -c 2 -F 250:500 -n10s
 
         capture machine:
 
-          $ bat -C plughw:1,0 -c 2 -F 250:500
+          $ alsabat -C plughw:1,0 -c 2 -F 250:500
 * If target frequency (set by option "-F". 997 Hz by default) be detected, return 0. Otherwise return error code.
 
-          $ ./bat -D plughw:1,0 -c 2 -F 250:500
+          $ alsabat -D plughw:1,0 -c 2 -F 250:500
 
           bat version 0.01
 
@@ -79,3 +79,11 @@ Combo loop back connection usually supports only 1 channel, due to the mono mic.
           Detected at least 1 signal(s) in total
 
           Return value is 0
+
+### Feature Testing
+After install, a bash script can be used to test basic alsabat features. You need to loopback connect the line-in and the line-out port on your computer, and run
+
+        $ alsabat-test.sh plughw:1,0 plughw:1,0
+
+The parameters are for playback device and capture device. If they are the same device, the second parameter can be ignored. If no paramater, the script will use "default" as default device name.
+Your hardware may not support all features so some cases may fail. With the command above, In my Haswell PC, 20/20 cases passes with ALSA backend, and 14/20 cases passes with tinyalsa backend.
