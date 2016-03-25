@@ -7,6 +7,14 @@ BAT is available on alsa-utils package. Access from browser: http://git.alsa-pro
 ## Infrastucture
 ![BAT Infrastructure](https://cloud.githubusercontent.com/assets/10491584/9727863/080c65d6-5636-11e5-84f1-24883647650f.png)
 
+## General Linux machine testing
+A typical infrastructure showing the analog test connection on Linux machine.
+![HDMI/DP/analog audio testing connection](https://cloud.githubusercontent.com/assets/10491584/14047629/f74fd7aa-f2e3-11e5-8c30-29a681efa907.png)
+
+## General Android device testing
+A typical infrastructure showing the analog test connection and flow on Android device. The NTP feature is in developing.
+![Android device testing flow]()
+
 ## Features for current release (1.1.0-bat1)
 - [ ] Analog and display(both DP/HDMI) audio playback
 - [ ] Analog audio capture and spectrum analyze
