@@ -1,9 +1,9 @@
-### Linux
-        $ bat -D<soundcard>
+### Linux with ALSA/tinyalsa
+        $ alsabat -D<soundcard>
 ### Ubuntu/Fedora
-        $ bat -Dpulse
-        $ bat -Ddefault
+        $ alsabat
+        $ alsabat -Dpulse
+        $ alsabat -Ddefault
 ### Chromium OS
-        $ bat -Ddefault
-### Android/Linux with tinyalsa
-        $ bat -D<soundcard> -t
+        $ alsabat
+        $ alsabat -Ddefault
