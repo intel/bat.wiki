@@ -5,11 +5,11 @@ We list packages required for BAT building under Ubuntu 14.04.02:
 
         $ sudo apt-get build-dep alsa-utils
 
-* (Optional) The fftw3 lib for FFT analyze. On a platform with no fftw3 lib installed, BAT can also be built and run, but the data analysis module will not functional.
+* (Optional) The libfftw3 library for FFT analyze. BAT will detect the libfftw3.so in system when compile, if not found, the data analysis module will not functional.
 
         $ sudo apt-get install libfftw3-dev
 
-* (Optional) The tinyalsa lib support. Use configure option "--enable-alsabat-backend-tiny" to use alsabat as backend lib instead of ALSA.
+* (Optional) The tinyalsa library support. Use configure option "--enable-alsabat-backend-tiny" to use alsabat as backend lib instead of ALSA.
 
         $ git clone https://github.com/tinyalsa/tinyalsa.git
 
