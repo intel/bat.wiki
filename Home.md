@@ -13,7 +13,7 @@ A typical infrastructure showing the analog test connection on Linux machine.
 
 ## General Android device testing
 A typical infrastructure showing the analog test connection and flow on Android device. The NTP feature is in developing.
-![Android device testing flow]()
+![Android device testing flow](https://cloud.githubusercontent.com/assets/10491584/14047871/78764aa2-f2e5-11e5-93c1-598ad2227ed4.png)
 
 ## Features for current release (1.1.0-bat1)
 - [ ] Analog and display(both DP/HDMI) audio playback
