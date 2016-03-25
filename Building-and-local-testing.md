@@ -31,11 +31,3 @@ BAT is installed together with other component in alsa-utils package. To disable
         $ make
 
         $ sudo make install
-
-### Testing
-After install, a bash script can be used to test basic alsabat features. You need to loopback connect the line-in and the line-out port on your computer, and run
-
-        $ alsabat-test.sh plughw:1,0 plughw:1,0
-
-The parameters are for playback device and capture device. If they are the same device, the second parameter can be ignored. If no paramater, the script will use "default" as default device name.
-Your hardware may not support all features so some cases may fail. With the command above, In my Haswell PC, 20/20 cases passes with ALSA backend, and 14/20 cases passes with tinyalsa backend.
